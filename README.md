@@ -26,16 +26,19 @@ I build **Véu** — per-app privacy for rooted Android. It gives every app you 
 |:--:|---|---|
 | <img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18"/> | **Per-app identifiers** | Android ID, Advertising ID, App Set ID, IMEI/MEID, serial, Wi-Fi & Bluetooth |
 | <img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18"/> | **Device profile** | Brand, model and fingerprint of a real device |
-| <img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18"/> | **Region** | Time zone and language per app |
+| <img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18"/> | **Location and region** | Any point on the map, plus time zone, language, carrier and SIM per app |
+| <img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18"/> | **Network** | One proxy per app, VPN hidden, trackers blocked |
+| <img src="https://img.shields.io/badge/-DATA-fdcb6e?style=flat-square" height="18"/> | **Personal data** | Fictional contacts, calendar, calls, SMS and photos |
+| <img src="https://img.shields.io/badge/-SYS-d63031?style=flat-square" height="18"/> | **Whole-device mode** | Location, cell towers and Wi-Fi replaced for every app |
 | <img src="https://img.shields.io/badge/-ZYG-e17055?style=flat-square" height="18"/> | **Full consistency** | Zygisk module: native, `getprop` and `settings` match Java |
 
-Available in the LSPosed module repo: `io.github.bahlucas_devops.veu`
+[Download the latest version](https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest) (LSPosed module `io.github.bahlucas_devops.veu`) · [Support, bugs and ideas](https://github.com/bahlucas-devops/veu-suporte)
 
 ### Stack
 
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white"/> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/C%2FC%2B%2B%20(Zygisk)-00599C?style=flat&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/LSPosed%20%2F%20libxposed-00b894?style=flat"/> <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat&logo=cloudflare&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black"/>
 
-<div align="center"><a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/%E2%96%B6%20TRY%20V%C3%89U%20FREE%20FOR%201%20HOUR-6c5ce7?style=for-the-badge&color=00b894"/></a></div>
+<div align="center"><a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/%E2%96%B6%20TRY%20V%C3%89U%20FREE%20FOR%2015%20MIN-6c5ce7?style=for-the-badge&color=00b894"/></a></div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=6c5ce7&height=2&width=100%25" width="100%" />
 
@@ -50,12 +53,15 @@ Eu crio o **Véu** — privacidade por app para Android com root. Cada app que v
 |:--:|---|---|
 | <img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18"/> | **IDs por app** | Android ID, ID de publicidade, App Set ID, IMEI/MEID, serial, Wi-Fi e Bluetooth |
 | <img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18"/> | **Perfil de aparelho** | Marca, modelo e fingerprint de um aparelho real |
-| <img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18"/> | **Região** | Fuso e idioma por app |
+| <img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18"/> | **Localização e região** | Qualquer ponto do mapa, com fuso, idioma, operadora e chip por app |
+| <img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18"/> | **Rede** | Um proxy por app, VPN escondida, rastreadores bloqueados |
+| <img src="https://img.shields.io/badge/-DATA-fdcb6e?style=flat-square" height="18"/> | **Dados pessoais** | Contatos, calendário, chamadas, SMS e fotos fictícios |
+| <img src="https://img.shields.io/badge/-SYS-d63031?style=flat-square" height="18"/> | **Modo aparelho todo** | Localização, torres e Wi-Fi trocados para todos os apps |
 | <img src="https://img.shields.io/badge/-ZYG-e17055?style=flat-square" height="18"/> | **Coerência total** | Módulo Zygisk: nativo, `getprop` e `settings` iguais ao Java |
 
-Disponível no repositório de módulos do LSPosed: `io.github.bahlucas_devops.veu`
+[Baixar a última versão](https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest) (módulo LSPosed `io.github.bahlucas_devops.veu`) · [Suporte, bugs e ideias](https://github.com/bahlucas-devops/veu-suporte)
 
-<div align="center"><a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/%E2%96%B6%20TESTAR%20O%20V%C3%89U%20GR%C3%81TIS%20POR%201%20HORA-6c5ce7?style=for-the-badge&color=00b894"/></a></div>
+<div align="center"><a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/%E2%96%B6%20TESTAR%20O%20V%C3%89U%20GR%C3%81TIS%20POR%2015%20MIN-6c5ce7?style=for-the-badge&color=00b894"/></a></div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=6c5ce7&height=2&width=100%25" width="100%" />
 
@@ -70,11 +76,14 @@ Creo **Véu** — privacidad por app para Android con root. Cada app que elijas 
 |:--:|---|---|
 | <img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18"/> | **IDs por app** | Android ID, ID de publicidad, App Set ID, IMEI/MEID, serial, Wi-Fi y Bluetooth |
 | <img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18"/> | **Perfil de dispositivo** | Marca, modelo y fingerprint de un dispositivo real |
-| <img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18"/> | **Región** | Zona horaria e idioma por app |
+| <img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18"/> | **Ubicación y región** | Cualquier punto del mapa, con zona horaria, idioma, operadora y chip por app |
+| <img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18"/> | **Red** | Un proxy por app, VPN oculta, rastreadores bloqueados |
+| <img src="https://img.shields.io/badge/-DATA-fdcb6e?style=flat-square" height="18"/> | **Datos personales** | Contactos, calendario, llamadas, SMS y fotos ficticios |
+| <img src="https://img.shields.io/badge/-SYS-d63031?style=flat-square" height="18"/> | **Modo todo el dispositivo** | Ubicación, antenas y Wi-Fi cambiados para todas las apps |
 | <img src="https://img.shields.io/badge/-ZYG-e17055?style=flat-square" height="18"/> | **Coherencia total** | Módulo Zygisk: nativo, `getprop` y `settings` iguales a Java |
 
-Disponible en el repositorio de módulos de LSPosed: `io.github.bahlucas_devops.veu`
+[Descargar la última versión](https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest) (módulo LSPosed `io.github.bahlucas_devops.veu`) · [Soporte, errores e ideas](https://github.com/bahlucas-devops/veu-suporte)
 
-<div align="center"><a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/%E2%96%B6%20PRUEBA%20V%C3%89U%20GRATIS%20POR%201%20HORA-6c5ce7?style=for-the-badge&color=00b894"/></a></div>
+<div align="center"><a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/%E2%96%B6%20PRUEBA%20V%C3%89U%20GRATIS%20POR%2015%20MIN-6c5ce7?style=for-the-badge&color=00b894"/></a></div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer&text=veuprivacidade.com.br&fontColor=ffffff&fontSize=20&fontAlignY=78" width="100%" />
